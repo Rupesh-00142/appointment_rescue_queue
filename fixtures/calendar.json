@@ -1,0 +1,5 @@
+{"items":[
+ {"id":"evt_101","summary":"Dental check-up","status":"confirmed","start":{"dateTime":"2026-12-11T10:00:00+05:30"},"extendedProperties":{"private":{"name":"Asha (fake)","phone":"+91-00000-00001","simReply":"reschedule","newTime":"2026-12-14T16:00:00+05:30"}}},
+ {"id":"evt_102","summary":"Eye test","status":"confirmed","start":{"dateTime":"2026-12-11T12:30:00+05:30"},"extendedProperties":{"private":{"name":"Ravi (fake)","phone":"+91-00000-00002","simReply":"confirm"}}},
+ {"id":"evt_099","summary":"Skin consultation (old)","status":"confirmed","start":{"dateTime":"2026-12-01T11:00:00+05:30"},"extendedProperties":{"private":{"name":"Meena (fake)","phone":"+91-00000-00003","simReply":"reschedule"}}}
+]}

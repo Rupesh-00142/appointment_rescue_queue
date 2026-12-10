@@ -1,0 +1,29 @@
+[
+  {
+    "event_id": "evt_101",
+    "name": "Asha (fake)",
+    "title": "Dental check-up",
+    "start": "2026-12-11T10:00:00+05:30",
+    "call_id": "sim_call_22812747",
+    "status": "reschedule requested",
+    "note": "Namaste Asha (fake), reminder: Dental check-up at 2026-12-11T10:00:00+05:30. Confirm or reschedule?"
+  },
+  {
+    "event_id": "evt_102",
+    "name": "Ravi (fake)",
+    "title": "Eye test",
+    "start": "2026-12-11T12:30:00+05:30",
+    "call_id": "sim_call_cb416790",
+    "status": "confirmed",
+    "note": "Namaste Ravi (fake), reminder: Eye test at 2026-12-11T12:30:00+05:30. Confirm or reschedule?"
+  },
+  {
+    "event_id": "evt_099",
+    "name": "Meena (fake)",
+    "title": "Skin consultation (old)",
+    "start": "2026-12-01T11:00:00+05:30",
+    "call_id": "",
+    "status": "blocked",
+    "note": "stale: start time has passed"
+  }
+]

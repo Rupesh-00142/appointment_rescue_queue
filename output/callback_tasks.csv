@@ -1,0 +1,2 @@
+task_id,owner,action,call_id,state
+task_evt_101,Front desk (human),Call Asha (fake) to confirm 2026-12-14T16:00:00+05:30,sim_call_22812747,open
